@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --twiggy-orange: #f2542d;
+  --twiggy-orange-hover: #dc431e;
+  --twiggy-ink: #16171d;
+  --twiggy-muted: #646775;
+  --twiggy-bg: #f7f6f2;
+  --twiggy-surface: #ffffff;
+  --twiggy-border: #e7e5df;
+}
+
+html,
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Clean custom scrollbars for chat & cart panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d6d3cb;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b8b4aa;
+}
+

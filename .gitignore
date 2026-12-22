@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Next.js build & caches
+.next/
+out/
+dist/
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# Environment variables & secrets (keep .env.example)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Local SQLite database files (auto-created & seeded on boot)
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# Archives & OS files
+*.zip
+.DS_Store
+*.log
+
