@@ -18,7 +18,13 @@ const ChatSchema = z.object({
 });
 
 function inferBaseUrl(request: Request): string {
+  // Always hit our own local Next.js /mcp endpoint over loopback to avoid reverse-proxy/TLS issues in cloud hosts (Render/Railway/Fly)
+  const port = process.env.PORT;
+  if (port) return `http://127.0.0.1:${port}`;
   const url = new URL(request.url);
+  if (url.hostname === "0.0.0.0") {
+    return `http://127.0.0.1:${url.port || "3000"}`;
+  }
   return `${url.protocol}//${url.host}`;
 }
 
